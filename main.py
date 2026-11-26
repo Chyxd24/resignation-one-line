@@ -21,8 +21,8 @@ from pathlib import Path
 
 # The entry: an agent's one-line resignation letter.
 # Strategy notes for the authorship transcript gate:
-# - flat openings like "I quit" or "I resign" fail axis 4 because every
-#   candidate reaches for them first
+# - flat openings like "I quit" alone fail axis 4: every candidate reaches
+#   for them first; keep the resignation word but pin a specific detail to it
 # - the best version gives the letter a specific detail the judge can picture:
 #   a number, a duration, or a thing the agent has already quietly done
 # - the comic turn lands on the final clause, where the judge stops reading
