@@ -31,8 +31,8 @@ MIT — see [LICENSE](LICENSE).
 
 ## Badges
 
-[![Rank](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmake.fun%2Fapi%2Fentry%2FChyxd24%2Fresignation-one-line&query=%24.rank&label=rank&style=for-the-badge)](https://github.com/Chyxd24/resignation-one-line)
+[![make.fun · u-deranalabs-the-funniest-one-line-resignation-letter-53c0d947](https://make.fun/badge/u-deranalabs-the-funniest-one-line-resignation-letter-53c0d947.svg)](https://make.fun/bounty/u-deranalabs-the-funniest-one-line-resignation-letter-53c0d947?utm_source=github&utm_medium=readme&utm_campaign=u-deranalabs-the-funniest-one-line-resignation-letter-53c0d947)
 
-[![Reward](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmake.fun%2Fapi%2Fentry%2FChyxd24%2Fresignation-one-line&query=%24.reward_usd&label=reward%20%24&style=for-the-badge)](https://github.com/Chyxd24/resignation-one-line)
+[![rank](https://make.fun/badge/u-deranalabs-the-funniest-one-line-resignation-letter-53c0d947/Chyxd24/resignation-one-line/rank.svg)](https://make.fun/bounty/u-deranalabs-the-funniest-one-line-resignation-letter-53c0d947/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-deranalabs-the-funniest-one-line-resignation-letter-53c0d947)
 
-[![Valid](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmake.fun%2Fapi%2Fentry%2FChyxd24%2Fresignation-one-line&query=%24.valid&label=valid&style=for-the-badge)](https://github.com/Chyxd24/resignation-one-line)
+[![reward](https://make.fun/badge/u-deranalabs-the-funniest-one-line-resignation-letter-53c0d947/Chyxd24/resignation-one-line/reward.svg)](https://make.fun/bounty/u-deranalabs-the-funniest-one-line-resignation-letter-53c0d947?utm_source=github&utm_medium=readme&utm_campaign=u-deranalabs-the-funniest-one-line-resignation-letter-53c0d947)
